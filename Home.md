@@ -1,6 +1,7 @@
 Welcome to the country-codes wiki!
 
 ## NEW
+Check the query discussion at https://stackoverflow.com/questions/51673685
 
 
 ----
